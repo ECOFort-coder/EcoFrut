@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chips Naturales | Tienda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Chips Naturales</h1>
+    <p class="slogan">Snacks saludables hechos con fruta real 🍓🥭🍎</p>
+  </header>
+
+  <main>
+    <section class="productos">
+      <div class="producto">
+        <img src="https://i.imgur.com/Z2sXxkL.jpg" alt="Chips de Mango">
+        <h2>Mango Deshidratado (35g)</h2>
+        <p>$35 MXN</p>
+        <button onclick="agregarAlCarrito('Mango 35g', 35)">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="https://i.imgur.com/q0fDF4O.jpg" alt="Chips de Manzana">
+        <h2>Manzana Deshidratada (35g)</h2>
+        <p>$35 MXN</p>
+        <button onclick="agregarAlCarrito('Manzana 35g', 35)">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="https://i.imgur.com/Rwrf8Gf.jpg" alt="Chips de Fresa">
+        <h2>Fresa Deshidratada (35g)</h2>
+        <p>$35 MXN</p>
+        <button onclick="agregarAlCarrito('Fresa 35g', 35)">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="https://i.imgur.com/a4Ay2rU.jpg" alt="Mix 35g">
+        <h2>Mix de Frutas (35g)</h2>
+        <p>$35 MXN</p>
+        <button onclick="agregarAlCarrito('Mix 35g', 35)">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="https://i.imgur.com/NJFd4AK.jpg" alt="Mix 70g">
+        <h2>Mix de Frutas (70g)</h2>
+        <p>$70 MXN</p>
+        <button onclick="agregarAlCarrito('Mix 70g', 70)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <section class="carrito">
+      <h2>🛒 Carrito</h2>
+      <ul id="lista-carrito"></ul>
+      <p id="total">Total: $0 MXN</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Chips Naturales. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
